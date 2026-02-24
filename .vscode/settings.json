@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "new game unity tehtävä.sln"
+    "dotnet.defaultSolution": "new-game.sln"
 }
